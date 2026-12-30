@@ -1,0 +1,100 @@
+[
+ {
+  "nom": "p1",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "qui": "hugo",
+  "corps": {
+   "text": "[excited, talking fast to a friend] Dans ce monde, chacun naît avec une bougie.\n\nTant qu'elle brûle, t'as un pouvoir.\n\nLui, il soulève des maisons.\n\n[amused, talking fast] Elle, c'est la foudre. Elle s'en sert pour le café.\n\n[amazed, talking fast] Et lui, c'est Yvon. Il retourne les crêpes. Toutes les crêpes.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "p2",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "qui": "hugo",
+  "corps": {
+   "text": "[excited, talking fast to a friend] Moi, c'est Plume. Et ma bougie… elle a pas de mèche.\n\n[talking fast] J'ai essayé au lance-flammes. Elle a rien senti. [deadpan] Mes sourcils, si.\n\n[sincere, talking fast] Personne voulait de moi. Sauf Yvon.\n\n[amused] Il parlait des crêpes. Enfin… je croyais.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "p3",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "qui": "hugo",
+  "corps": {
+   "text": "[excited, talking fast to a friend] Et ici, y a une seule règle. On souffle pas. Jamais.\n\nMême sur sa soupe.\n\n[deadpan] Le prof de flûte est en prison.\n\n[tense, talking fast] Parce que si ta bougie s'éteint… tu deviens une statue de cire.\n\nAlors on a tout interdit. Même le vent.\n\n[tense, suspenseful] Et ce soir… la girouette a tourné.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "p4",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "qui": "hugo",
+  "corps": {
+   "text": "[excited, talking fast to a friend] [tense] Un Souffleur. Il éteignait les gens… comme on éteint un couloir.\n\n[amazed, talking fast] Le costaud lui a jeté une maison. [deadpan] Il a fait… un pas.\n\n[excited, talking fast] Mamie a envoyé toute la foudre du quartier. [stunned] Il a même pas ouvert les yeux.\n\n[defiant] Elle est déjà éteinte, monsieur.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "p5",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "qui": "hugo",
+  "corps": {
+   "text": "[excited, talking fast to a friend] [amazed] Un crêpier contre un Souffleur. Et… il gagnait.\n\n[amazed, emotional] Quinze ans… que je la regardais à l'envers.\n\n[cheeky] Ben… vous.\n\n[confident, provoking] Allez-y. Soufflez.\n\n[shouting, triumphant] Retour… de flamme !",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "p6",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "qui": "hugo",
+  "corps": {
+   "text": "[excited, talking fast to a friend] [relieved, warm] Et chaque flamme est rentrée chez elle.\n\n[curious, talking fast] Ma bougie avait dix anneaux. Il en reste neuf.\n\nEt en dessous… y avait un mot.\n\n[reading aloud] Ne retourne jamais cette bougie. Signé, Maman.\n\n[embarrassed] Oups.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "yv",
+  "voix": "z7CsRcSt1mjWPk2rlNTR",
+  "qui": "barbu",
+  "corps": {
+   "text": "[warm, gruff, fatherly] Quand ça marche pas d'un côté, petit… tu retournes.\n\n[shouting, furious] Hé ! Touche pas à mon apprenti !\n\n[tender, out of breath] Petit… tu retournes.\n\n[proud, satisfied] Voilà. Cuite des deux côtés.",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ },
+ {
+  "nom": "so",
+  "voix": "GFj5Qf6cNQ3Lgp8VKBwc",
+  "qui": "olivier",
+  "corps": {
+   "text": "[soft, polite, chilling, slow] Bonsoir. … Bonne nuit.\n\n[soft, polite, slow] Bonne nuit. … Bonne nuit, madame.\n\n[cold, disappointed] Une bougie sans mèche… ça ne sert à rien.\n\n[soft, chilling] Bonne nuit.\n\n[shocked, trembling] Qui… qui l'a allumée ?",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ }
+]

@@ -1,0 +1,42 @@
+# Clés et mots de passe : jamais dans ce dépôt (il est public)
+.env
+.env.*
+*.env
+*.key
+*.pem
+
+# Images calculées, caches et brouillons (45 Go, se recalculent)
+/anime/out
+/anime/cache
+/anime/brouillon
+/anime/kit/cache
+/anime/tests/*
+!/anime/tests/*.py
+*.exr
+*.pkl
+*.npy
+*.npz
+
+# Pistes son fabriquées par le code à partir de audio/prises et audio/prises_ep2
+/anime/audio/essai
+/anime/audio/extra
+/anime/audio/prises_essai
+/anime/audio/prises_p2
+*.wav
+
+# Vidéos et archives : trop lourdes pour GitHub (100 Mo par fichier au plus)
+*.mp4
+*.mov
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+venv/
+.venv/
+
+# Journaux et système
+*.log
+.DS_Store

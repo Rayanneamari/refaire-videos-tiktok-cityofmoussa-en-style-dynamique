@@ -1,0 +1,116 @@
+[
+ {
+  "nom": "q1",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "corps": {
+   "text": "[excited, talking fast to a friend] Maman m'avait écrit : ne retourne jamais cette bougie.\n\n[guilty] Je l'ai retournée.\n\n[nervous, hurried] Je l'ai vite remise à l'envers.\n\n[deadpan] Trop tard.\n\n[tense, fast] Dix Souffleurs. S'ils éteignent ta bougie, t'es une statue.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "q2",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "corps": {
+   "text": "[excited, talking fast to a friend] Deux cents personnes. Douze chaises.\n\n[amazed, fast] Elle, c'est Suie. Elle brûle sa bougie par les deux bouts.\n\n[tense, fast] Un bâillement, ça s'attrape. Et bâiller… c'est souffler.\n\n[yawning] J'ai bâillé aussi. [cheeky, fast] Mais une bougie à l'envers, ça s'éteint pas.\n\n[panicked] Pardon !",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "q3",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "corps": {
+   "text": "[serious, talking fast] Chaque retour de flamme me coûte un anneau. À zéro, la statue, c'est moi.\n\n[confident] Neuf anneaux. Neuf Souffleurs. Ça tombe juste.\n\n[shouting] Huit ! Sept ! Six ! Cinq ! Quatre ! Trois ! Deux ! Un !\n\n[out of breath, smug] Un anneau. Un Souffleur. J'adore les maths.\n\n[horrified] Ils se regonflent.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "q4",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "corps": {
+   "text": "[shouting, worried] Tu vas t'éteindre !\n\n[sad, low voice] Un par un, ils se regonflent. Il me les fallait tous, d'un coup.\n\n[determined] On retourne toute la ville.\n\n[calm, brave] Une bougie, c'est pas fait pour durer.\n\n[excited, talking fast] On s'est passé le mot. À l'envers, une bougie, ça s'éteint pas.\n\n[amused, fast] Mille personnes, de la cire chaude sur la tête. Et interdit de crier.",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "q5",
+  "voix": "3Tp5mYhT9wrfnry9pzvV",
+  "corps": {
+   "text": "[calm, cheeky] Bonsoir.\n\n[shouting] Maintenant !\n\n[shouting, triumphant] Retour de flamme !\n\n[relieved, fast] Neuf Souffleurs sur la lune. Et plus personne pour les regonfler.\n\n[stunned] Il a éteint la lune.\n\n[weak, scared] Zéro.\n\n[trembling] Maman ?\n\n[emotional, soft] C'est toi… qui m'as soufflé la réponse.\n\n[fighting] Ha ! Hop ! Yaah !",
+   "model_id": "eleven_v4",
+   "language_code": "fr",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  }
+ },
+ {
+  "nom": "t1",
+  "voix": "Yx2a8qp2EqI9c5i8MzBo",
+  "corps": {
+   "text": "[cheeky, playful, fast] Bravo pour la porte. Et la cheminée ?\n\n[proud, very fast] Je vais deux fois plus vite. Je dure deux fois moins.\n\n[whispering, tense] Lui, s'il éternue, y a plus de quartier.\n\nEt l'autre… le regardez surtout pas.\n\n[yawns] [smug] Raté. J'en ai deux.\n\n[shouting] Ferme les yeux. Et tape !\n\nAïe !",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ },
+ {
+  "nom": "t2",
+  "voix": "Yx2a8qp2EqI9c5i8MzBo",
+  "corps": {
+   "text": "[urgent, brave] Cours. Je les occupe.\n\n[warm, smiling] Une bougie, c'est pas fait pour durer. C'est fait pour éclairer.\n\n[fighting] Ha ! Hop ! Yaah !\n\n[cocky, shouting] Raté ! J'en ai…\n\n[triumphant] Retour de flamme !\n\n[confused] Deux ! … J'ai raté quoi ?\n\n[uneasy] Attends… ils étaient pas dix ?",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ },
+ {
+  "nom": "yv2",
+  "voix": "z7CsRcSt1mjWPk2rlNTR",
+  "corps": {
+   "text": "[shouting] Tout le monde dedans !\n\n[warm, gruff, fatherly] Quand ça marche pas d'un côté, petit…\n\n[worried] Et toi ? Il te reste qu'un anneau.\n\n[whispering] Retourne ta bougie.\n\n[shouting] Retour de flamme !",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ },
+ {
+  "nom": "so2",
+  "voix": "GFj5Qf6cNQ3Lgp8VKBwc",
+  "corps": {
+   "text": "[soft, polite, chilling] Re-bonsoir.\n\n[soft, polite, slow] Vous avez un anneau. Nous avons toute la nuit.\n\n[soft, chilling] Bonne nuit, petit.",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ },
+ {
+  "nom": "ma",
+  "voix": "2oMnSKxLeHBxE0KdeHJD",
+  "corps": {
+   "text": "[whispering] Retourne-les. Tous.\n\n[whispering, tender] Je t'avais écrit… de ne jamais la retourner.\n\n[whispering, trembling] Bonne nuit, mon cœur.",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ },
+ {
+  "nom": "br",
+  "voix": "Pu9MMuPx0BqjFaVxHf8W",
+  "corps": {
+   "text": "[long loud yawn] Haaaaah…\n\n[about to sneeze] Ah… ah… ah…\n\nAh… ah… [huge sneeze] Atchoum !",
+   "model_id": "eleven_v4",
+   "language_code": "fr"
+  }
+ }
+]
